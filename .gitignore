@@ -1,0 +1,13 @@
+# Test binaries, profiles
+*.test
+*.out
+*.coverprofile
+*.prof
+
+# Go workspace files: the local go.work lives one folder up, next to
+# vedit and vedsql, never in this repository
+go.work
+go.work.sum
+
+# macOS
+.DS_Store
